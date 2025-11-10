@@ -1,3 +1,18 @@
-/data/
+# Environment and local files
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Outputs (adjust if different)
+data_generation/outputs/
+output*/
+/data*/
+*.png
+*.jpg
+*.jpeg
+*.avif
+*.webp
 /.idea/
 /.env
