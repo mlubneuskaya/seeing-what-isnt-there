@@ -8,10 +8,10 @@ from src.utils.generate_prompts import create_batch_prompt_job, cleanup_storage,
 
 OBJECTS_DATA_DIR = "data/images/consumer_goods/objects"
 BACKGROUND_DATA_DIR = "data/images/consumer_goods/backgrounds"
-SETUP_FILE = "data/prompts/consumer_goods/setups.json"
+SETUP_FILE = "data/prompts/consumer_goods/setups-2.json"
 OUTPUT_RESULT_DIR = "data/prompts/consumer_goods"
-PROMPTS_FILE = "generated_prompts.json"
-FULL_SETUP_FILE = "data/prompts/consumer_goods/full_setups.json"
+PROMPTS_FILE = "generated_prompts-2.json"
+FULL_SETUP_FILE = "data/prompts/consumer_goods/full_setups-2.json"
 
 MODEL_NAME = "gemini-2.5-flash"
 JOB_DISPLAY_NAME = "product-placement-prompt-job"

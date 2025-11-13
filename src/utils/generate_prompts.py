@@ -67,7 +67,7 @@ def monitor_and_retrieve_batch_results(job_name: str, client: genai.Client, outp
 
                 elif batch_job.dest and batch_job.dest.inlined_responses:
                     if not output_result_file:
-                        output_result_file = 'output.json'
+                        output_result_file = 'generated_images.json'
                     print("Results are inline:")
                     responses = []
                     for i, inline_response in enumerate(batch_job.dest.inlined_responses):
